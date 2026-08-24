@@ -1,0 +1,17 @@
+{
+  "name": "quote-generator",
+  "version": "1.0.0",
+  "description": "A Pinterest-inspired quote discovery app with verified, attributed quotes.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2"
+  }
+}
